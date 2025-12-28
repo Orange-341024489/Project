@@ -1,0 +1,1 @@
+ lib/liblvgl.a lvgl/liblvgl_examples.a lv_demos/liblv_demos.a lib/liblv_drivers.a lib/liblvgl.a -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 

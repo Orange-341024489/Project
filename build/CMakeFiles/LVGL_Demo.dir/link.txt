@@ -1,0 +1,3 @@
+D:\bld_env\msys64\mingw64\bin\cmake.exe -E rm -f CMakeFiles\LVGL_Demo.dir/objects.a
+C:\unkx\mingw64\bin\ar.exe qc CMakeFiles\LVGL_Demo.dir/objects.a @CMakeFiles\LVGL_Demo.dir\objects1.rsp
+C:\unkx\mingw64\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\LVGL_Demo.dir/objects.a -Wl,--no-whole-archive -o LVGL_Demo.exe -Wl,--out-implib,libLVGL_Demo.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\LVGL_Demo.dir\linklibs.rsp

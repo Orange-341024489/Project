@@ -1,0 +1,4 @@
+{
+    "cmake.ignoreCMakeListsMissing": true,
+    "cmake.cmakePath": "D:\\bld_env\\msys64\\mingw64\\bin\\cmake.exe"
+}

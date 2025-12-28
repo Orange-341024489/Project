@@ -1,0 +1,220 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12.4"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "lvgl",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-lvgl-Debug-47a36f5d874207801d47.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12.4"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "lvgl",
+					"targetIndexes" : 
+					[
+						4,
+						5,
+						6
+					]
+				},
+				{
+					"build" : "lv_drivers",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-lv_drivers-Debug-62efadbb13d7d381e47c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12.4"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 2,
+					"source" : "lv_drivers",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "lv_demos",
+					"jsonFile" : "directory-lv_demos-Debug-3a7bb080d614b2ad0e8a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12.4"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 3,
+					"source" : "lv_demos",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "lv_100ask_teach_demos",
+					"jsonFile" : "directory-lv_100ask_teach_demos-Debug-813f027848e49b871086.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12.4"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "lv_100ask_teach_demos",
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						4
+					],
+					"name" : "LVGL_Demo",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "lvgl",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						4,
+						5,
+						6
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "lv_drivers",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "lv_demos",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "LVGL_Demo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LVGL_Demo-Debug-39ec8622938a65e8f3ca.json",
+					"name" : "LVGL_Demo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "lv_100ask_teach_demos::@e0317aff5dd3adaf3593",
+					"jsonFile" : "target-lv_100ask_teach_demos-Debug-b0d739a647376eb805cc.json",
+					"name" : "lv_100ask_teach_demos",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "lv_demos::@01c8f32bbe5d25316318",
+					"jsonFile" : "target-lv_demos-Debug-dc9e41d25fe94957b264.json",
+					"name" : "lv_demos",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "lv_drivers::@90bd00748c6f40d1d4ba",
+					"jsonFile" : "target-lv_drivers-Debug-76c8e16adb3a0fa1f69c.json",
+					"name" : "lv_drivers",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "lvgl::@b16ffba5fedc7c547903",
+					"jsonFile" : "target-lvgl-Debug-b747e4df1beb3d2f66a9.json",
+					"name" : "lvgl",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "lvgl_demos::@b16ffba5fedc7c547903",
+					"jsonFile" : "target-lvgl_demos-Debug-cf9309c5b07895da5a9f.json",
+					"name" : "lvgl_demos",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "lvgl_examples::@b16ffba5fedc7c547903",
+					"jsonFile" : "target-lvgl_examples-Debug-a8f7a5fe1f3fd5dc4210.json",
+					"name" : "lvgl_examples",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/Users/Administrator/Documents/Projtct/STM32F103/Program/LVGL_Demo/build",
+		"source" : "D:/Users/Administrator/Documents/Projtct/STM32F103/Program/LVGL_Demo"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 4
+	}
+}

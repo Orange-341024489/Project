@@ -1,0 +1,21 @@
+# 构建目录
+out/
+build/
+cmake-build-*/
+
+# 编译生成文件
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db

@@ -1,0 +1,333 @@
+{
+	"archive" : {},
+	"artifacts" : 
+	[
+		{
+			"path" : "lv_100ask_teach_demos/liblv_100ask_teach_demos.a"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library"
+		],
+		"files" : 
+		[
+			"lv_100ask_teach_demos/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 2,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-std=gnu11"
+				}
+			],
+			"language" : "C",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					1
+				],
+				"standard" : "11"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31
+			]
+		}
+	],
+	"id" : "lv_100ask_teach_demos::@e0317aff5dd3adaf3593",
+	"name" : "lv_100ask_teach_demos",
+	"nameOnDisk" : "liblv_100ask_teach_demos.a",
+	"paths" : 
+	{
+		"build" : "lv_100ask_teach_demos",
+		"source" : "lv_100ask_teach_demos"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_2_1_1/lv_100ask_demo_course_2_1_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_2_2_2/lv_100ask_demo_course_2_2_2.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_2_2_3/lv_100ask_demo_course_2_2_3.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_2_2_4/lv_100ask_demo_course_2_2_4.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_2_2_5/lv_100ask_demo_course_2_2_5.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_2_2_6/lv_100ask_demo_course_2_2_6.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_10_1/lv_100ask_demo_course_3_10_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_10_1/lv_100ask_font_source_han_mono_extra_light_32.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_10_3/lv_100ask_demo_course_3_10_3.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_11_1/lv_100ask_demo_course_3_11_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_11_2/lv_100ask_demo_course_3_11_2.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_11_3/lv_100ask_demo_course_3_11_3.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_12_1/lv_100ask_demo_course_3_12_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_12_2/lv_100ask_demo_course_3_12_2.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_13_1/lv_100ask_demo_course_3_13_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_14_1/lv_100ask_demo_course_3_14_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_14_2/lv_100ask_demo_course_3_14_2.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_1_1/lv_100ask_demo_course_3_1_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_1_2/lv_100ask_demo_course_3_1_2.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_2_1/lv_100ask_demo_course_3_2_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_3_1/lv_100ask_demo_course_3_3_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_4_1/lv_100ask_demo_course_3_4_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_5_1/lv_100ask_demo_course_3_5_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_6_1/lv_100ask_demo_course_3_6_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_7_1/lv_100ask_demo_course_3_7_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_8_1/lv_100ask_demo_course_3_8_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_3_9_1/lv_100ask_demo_course_3_9_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_6_1_1/lv_100ask_demo_course_6_1_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_6_4_1/lv_100ask_demo_course_6_4_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_x_1_1/lv_100ask_demo_course_x_1_1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_x_1_1/my_fontawesome_30.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lv_100ask_teach_demos/src/lv_100ask_demo_course_x_1_1/my_fontawesome_60.c",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}
